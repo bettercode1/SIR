@@ -1,0 +1,62 @@
+[
+  {
+    "booth_id": "Booth-1",
+    "voter_count": 130,
+    "z_score": -0.3037,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-10",
+    "voter_count": 124,
+    "z_score": -0.771,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-2",
+    "voter_count": 145,
+    "z_score": 0.8644,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-3",
+    "voter_count": 138,
+    "z_score": 0.3193,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-4",
+    "voter_count": 136,
+    "z_score": 0.1635,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-5",
+    "voter_count": 134,
+    "z_score": 0.0078,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-6",
+    "voter_count": 140,
+    "z_score": 0.475,
+    "anomaly_flag": false
+  },
+  {
+    "booth_id": "Booth-7",
+    "voter_count": 160,
+    "z_score": 2.0326,
+    "anomaly_flag": true
+  },
+  {
+    "booth_id": "Booth-8",
+    "voter_count": 112,
+    "z_score": -1.7055,
+    "anomaly_flag": true
+  },
+  {
+    "booth_id": "Booth-9",
+    "voter_count": 120,
+    "z_score": -1.0825,
+    "anomaly_flag": true
+  }
+]

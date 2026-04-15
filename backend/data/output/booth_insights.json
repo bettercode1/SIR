@@ -1,0 +1,102 @@
+[
+  {
+    "booth_id": "Booth-1",
+    "total_voters": 130,
+    "duplicate_count": 3,
+    "anomaly_count": 0,
+    "high_household_count": 79,
+    "usual_household_threshold": 177,
+    "clean_voters": 127,
+    "risk_score": 4
+  },
+  {
+    "booth_id": "Booth-10",
+    "total_voters": 124,
+    "duplicate_count": 3,
+    "anomaly_count": 0,
+    "high_household_count": 77,
+    "usual_household_threshold": 177,
+    "clean_voters": 121,
+    "risk_score": 0
+  },
+  {
+    "booth_id": "Booth-2",
+    "total_voters": 145,
+    "duplicate_count": 3,
+    "anomaly_count": 0,
+    "high_household_count": 93,
+    "usual_household_threshold": 177,
+    "clean_voters": 142,
+    "risk_score": 36
+  },
+  {
+    "booth_id": "Booth-3",
+    "total_voters": 138,
+    "duplicate_count": 5,
+    "anomaly_count": 0,
+    "high_household_count": 94,
+    "usual_household_threshold": 177,
+    "clean_voters": 133,
+    "risk_score": 41
+  },
+  {
+    "booth_id": "Booth-4",
+    "total_voters": 136,
+    "duplicate_count": 0,
+    "anomaly_count": 0,
+    "high_household_count": 94,
+    "usual_household_threshold": 177,
+    "clean_voters": 136,
+    "risk_score": 34
+  },
+  {
+    "booth_id": "Booth-5",
+    "total_voters": 134,
+    "duplicate_count": 2,
+    "anomaly_count": 0,
+    "high_household_count": 95,
+    "usual_household_threshold": 177,
+    "clean_voters": 132,
+    "risk_score": 39
+  },
+  {
+    "booth_id": "Booth-6",
+    "total_voters": 140,
+    "duplicate_count": 2,
+    "anomaly_count": 0,
+    "high_household_count": 91,
+    "usual_household_threshold": 177,
+    "clean_voters": 138,
+    "risk_score": 30
+  },
+  {
+    "booth_id": "Booth-7",
+    "total_voters": 160,
+    "duplicate_count": 7,
+    "anomaly_count": 160,
+    "high_household_count": 119,
+    "usual_household_threshold": 177,
+    "clean_voters": 0,
+    "risk_score": 100
+  },
+  {
+    "booth_id": "Booth-8",
+    "total_voters": 112,
+    "duplicate_count": 3,
+    "anomaly_count": 112,
+    "high_household_count": 81,
+    "usual_household_threshold": 177,
+    "clean_voters": 0,
+    "risk_score": 9
+  },
+  {
+    "booth_id": "Booth-9",
+    "total_voters": 120,
+    "duplicate_count": 4,
+    "anomaly_count": 120,
+    "high_household_count": 91,
+    "usual_household_threshold": 177,
+    "clean_voters": 0,
+    "risk_score": 33
+  }
+]

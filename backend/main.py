@@ -39,10 +39,12 @@ FRONTEND_ORIGINS = tuple(
     for origin in os.getenv("FRONTEND_ORIGINS", ",".join(DEFAULT_ORIGINS)).split(",")
     if origin.strip()
 )
+FRONTEND_ORIGIN_REGEX = os.getenv("FRONTEND_ORIGIN_REGEX", r"https://.*\.netlify\.app").strip() or None
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=list(FRONTEND_ORIGINS),
+    allow_origin_regex=FRONTEND_ORIGIN_REGEX,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -504,6 +506,12 @@ def optimize_route_endpoint(body: OptimizeRouteRequest) -> dict:
 @app.get("/health")
 def health() -> dict:
     return {"status": "healthy"}
+
+
+@app.get("/")
+def root() -> dict:
+    """Basic service metadata for quick browser checks."""
+    return {"service": "voter-duplicate-backend", "status": "ok", "health_path": "/health"}
 
 
 @app.post("/schedule-survey")

@@ -683,6 +683,17 @@ export default function App() {
         <button type="button" onClick={downloadOutputPdf} disabled={busy || actionableRecords.length === 0}>
           {t("toolbar.downloadPdf")}
         </button>
+        <a
+          href="https://sir-2.vercel.app/"
+          className={`toolbar-link ${busy ? "disabled" : ""}`}
+          aria-disabled={busy ? "true" : "false"}
+          onClick={(event) => {
+            if (busy) event.preventDefault();
+          }}
+          title="Open Smart Voter Dashboard"
+        >
+          Smart Voter Dashboard
+        </a>
       </div>
 
       {message && (
@@ -1305,6 +1316,14 @@ export default function App() {
           </tbody>
         </table>
       </div>
+      <a
+        className="chatbot-fab"
+        href="https://sir-ai-voice-chat.netlify.app/"
+        aria-label="Open chatbot assistant"
+        title="Open chatbot assistant"
+      >
+        🤖
+      </a>
     </div>
   );
 }
